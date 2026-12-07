@@ -208,8 +208,8 @@ importers:
         specifier: ^3.14.13
         version: 3.14.24(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@uniswap/default-token-list':
-        specifier: ^22.20.0
-        version: 22.33.0
+        specifier: ^23.0.0
+        version: 23.0.0
       '@vercel/analytics':
         specifier: ^2.0.1
         version: 2.0.1(react@19.3.1)(vue@3.5.44(typescript@6.0.3))
@@ -4045,8 +4045,8 @@ packages:
   '@ungap/structured-clone@1.4.0':
     resolution: {integrity: sha512-1mEZtMKPM09vDmQt5y7YvmN2+DFTP7Tg0EWXdic8/C6VRnpb33e4ghisCIE3WZjsE2N8mf+QV1Zqh7ZFYLWInQ==}
 
-  '@uniswap/default-token-list@22.33.0':
-    resolution: {integrity: sha512-w9fFCWVuANBdvLxhljcERXX/akOpi0Kd84dQajDPhcXNCGS1l8JJs3/nvT8zwzK/tbLinR4E9b/CeIycdAferQ==}
+  '@uniswap/default-token-list@23.0.0':
+    resolution: {integrity: sha512-VtDOI2l9YwnEQ8poz2vC7BNWH94lXkWFTDtrV8SvA5LevEbieGOcSBCwtkZO6mjSZXjhwBjB1B0K1YfITABLvQ==}
 
   '@vanilla-extract/css@1.20.1':
     resolution: {integrity: sha512-5I9RNo5uZW9tsBnqrWzJqELegOqTHBrZyDFnES0gR9gJJHBB9dom1N0bwITM9tKwBcfKrTX4a6DHVeQdJ2ubQA==}
@@ -4914,6 +4914,7 @@ packages:
 
   axios-retry@4.5.0:
     resolution: {integrity: sha512-aR99oXhpEDGo0UuAlYcn2iGRds30k366Zfa05XWScR9QaQD4JYiP3/1Qt1u7YlefUOK+cn0CcwoL1oefavQUlQ==}
+    deprecated: axios-retry is no longer maintained. See https://github.com/softonic/axios-retry for alternatives.
     peerDependencies:
       axios: 0.x || 1.x
 
@@ -14153,7 +14154,7 @@ snapshots:
 
   '@ungap/structured-clone@1.4.0': {}
 
-  '@uniswap/default-token-list@22.33.0': {}
+  '@uniswap/default-token-list@23.0.0': {}
 
   '@vanilla-extract/css@1.20.1(babel-plugin-macros@3.1.0)':
     dependencies:
